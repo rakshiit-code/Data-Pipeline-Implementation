@@ -1,6 +1,6 @@
 # Data Engineering Portfolio
 
-![Project Status](https://img.shields.io/badge/Internship_Portfolio-Active-blue?style=for-the-badge)
+
 ![Database Engine](https://img.shields.io/badge/DBMS-SQLite3%20%7C%20PostgreSQL-emerald?style=for-the-badge)
 ![Pipeline Stack](https://img.shields.io/badge/Pipeline-Python%20%7C%20Pandas-orange?style=for-the-badge)
 
